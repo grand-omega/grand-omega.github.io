@@ -1,6 +1,6 @@
 base_url = "https://grand-omega.github.io"
 title = "Grand Ωmega"
-description = "Knowledge base and blog for Grand Ωmega"
+description = "Self-hosted AI and sport-science software"
 compile_sass = true
 build_search_index = true
 generate_feeds = false
