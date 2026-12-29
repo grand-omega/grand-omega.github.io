@@ -1,42 +1,24 @@
 +++
 title = "Project AGN"
 date = 2026-05-01
-description = "An agentic framework for academic research — paper-writing pipelines, GPU-shader R&D, and an AI conference reviewer (coming soon)."
+description = "An experiment in running a research-paper pipeline with a team of Claude Code agents."
+weight = 3
+
+[extra]
+status = "Archived"
+active = false
+stack = ["Python"]
+repos = ["agn-paper-machine"]
 +++
 
-**Project AGN** *(Agent)* is an agentic framework for academic research.
+**Project AGN** was an experiment in letting a team of role-specialized
+Claude Code agents take a research direction through literature review,
+experiments, writing, and revision.
 
-Rather than build yet another agent runtime, AGN orchestrates **role-
-specialized Claude Code agents** as persistent actors — literature
-reviewer, experimenter, paper writer, reviewer — wired together with
-SQLite state and JSONL event logs.
-
-## Repositories
-
-### [agn-paper-machine](https://github.com/grand-omega/agn-paper-machine)
-
-An autonomous research-paper generation pipeline. A Python orchestration
-layer drives a team of role-specialized agents through literature review,
-experiment design, drafting, and self-review, with persistent memory and
-explicit message budgeting.
-
-**Stack:** Python, Claude Code as runtime, SQLite, JSONL events.
-
-### [agn-shader-framework](https://github.com/grand-omega/agn-shader-framework)
-
-A multi-agent framework for GPU and shader R&D — planner, coder, analyst,
-git-ops, LaTeX reporter, dashboard. Currently early-stage scaffolding for
-agent-team experimentation.
-
-**Stack:** Python, `uv`, pytest, ruff, vectorbt.
-
-## Roadmap
-
-- **AI conference reviewer** — coming soon. An automated reviewer agent
-  for academic submissions, sharing the same role/state primitives as
-  the paper machine.
+A small Python orchestrator gives each agent a persistent session, a message
+budget, and shared state, and leaves everything else to Claude Code.
 
 ## Status
 
-**Mature prototype** for the paper machine; **early scaffolding** for the
-shader framework. Active development across both.
+Archived in December 2026. The code stays available, read-only, in
+[agn-paper-machine](https://github.com/grand-omega/agn-paper-machine).

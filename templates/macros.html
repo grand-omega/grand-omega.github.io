@@ -1,0 +1,19 @@
+{% macro cards(pages, active) %}
+<ul class="card-list">
+{% for page in pages %}{% if page.extra.active == active %}
+    <li class="card">
+        <div class="card-head">
+            <a href="{{ page.permalink }}" class="card-title">{{ page.title }}</a>
+            <span class="status{% if not active %} status-off{% endif %}">{{ page.extra.status }}</span>
+        </div>
+        <p>{{ page.description }}</p>
+        <div class="card-foot">
+            <span>{{ page.extra.stack | join(sep=" · ") }}</span>
+            {% if page.extra.repos %}{% for r in page.extra.repos %}
+            <a href="https://github.com/grand-omega/{{ r }}">{{ r }}</a>
+            {% endfor %}{% endif %}
+        </div>
+    </li>
+{% endif %}{% endfor %}
+</ul>
+{% endmacro cards %}
